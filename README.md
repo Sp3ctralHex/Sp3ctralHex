@@ -48,8 +48,7 @@ These are planned projects, not claims of released software.
 Research is intended for lawful, explicitly authorized environments. Respect privacy, obtain permission before testing, and report vulnerabilities responsibly.
 
 ## 06 // Contact
-
-[spectralhex4@gmail.com](mailto:spectralhex4@gmail.com) · [GitHub](https://github.com/Sp3ctralHex)
+ · [GitHub](https://github.com/Sp3ctralHex)
 
 ---
 <div align="center">
